@@ -1,6 +1,6 @@
 **Pembayang:**
 <details>
-<summary>Click to reveal proof</summary>
+<summary>Pembayang 1</summary>
 
-Both $\angle ABD$ and $\angle ACD$ subtend the same minor arc $AD$ of $\omega$, hence $\angle ABD = \angle ACD$.
+Sudut dalam semi bulatan
 </details>
