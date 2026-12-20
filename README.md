@@ -1,4 +1,4 @@
-# Masalah-Geometri
+# Masalah Geometri
 
 | # | Problem | Topic | Discussion |
 | :--- | :--- | :--- | :--- |
